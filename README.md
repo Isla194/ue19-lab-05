@@ -2,7 +2,7 @@
 
 Petite application **Python 3** qui interroge l'API publique [JokeAPI](https://v2.jokeapi.dev) avec la librairie `requests` et affiche une blague aléatoire dans le terminal.
 
-Projet réalisé dans le cadre du labo 5 « Git, CI/CD, Conteneurs et SAST » (UE19 – HELMo).
+Labo 5
 
 ## Fonctionnalités
 
